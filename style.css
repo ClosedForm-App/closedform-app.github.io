@@ -63,6 +63,17 @@ ul { padding-left: 1.25rem; }
 a { color: var(--link); }
 
 .lede { font-size: 1.15rem; color: var(--muted); }
+
+.formula {
+  font-family: "Times New Roman", "STIX Two Math", Cambria, Georgia, serif;
+  font-size: 1.35rem;
+  text-align: center;
+  margin: 1.5rem 0;
+  padding: 1rem;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  overflow-x: auto;
+}
 .muted { color: var(--muted); }
 
 footer {
