@@ -19,7 +19,16 @@
 
 * { box-sizing: border-box; }
 
-html { -webkit-text-size-adjust: 100%; }
+html {
+  -webkit-text-size-adjust: 100%;
+  /* Always reserve room for the vertical scrollbar so the centered column
+     doesn't shift between short pages (no scrollbar) and long ones. */
+  overflow-y: scroll;
+}
+
+@supports (scrollbar-gutter: stable) {
+  html { overflow-y: auto; scrollbar-gutter: stable; }
+}
 
 body {
   margin: 0;
