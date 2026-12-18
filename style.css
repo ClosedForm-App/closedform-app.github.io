@@ -59,15 +59,20 @@ header {
   text-decoration: none;
 }
 
-/* The mark: a hollow square at cap height after the name, like the end of a proof. */
-.brand::after {
-  content: "";
+/* The mark: a hollow square at cap height, like the end of a proof.
+   Drawn after the name in the header, and inline wherever .mark is used. */
+.brand::after,
+.mark {
   display: inline-block;
   box-sizing: border-box;
   width: 0.7em;
   height: 0.7em;
-  margin-left: 0.35em;
   border: 0.12em solid currentColor;
+}
+
+.brand::after {
+  content: "";
+  margin-left: 0.35em;
 }
 
 nav a { margin-left: 1.25rem; color: var(--muted); text-decoration: none; }
