@@ -1,3 +1,13 @@
+/* Logo font: STIX Two Text Semibold, Latin subset, self-hosted.
+   SIL Open Font License 1.1, see /fonts/OFL.txt. */
+@font-face {
+  font-family: "STIX Two Text";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/STIXTwoText-SemiBold-latin.woff2") format("woff2");
+}
+
 :root {
   --bg: #fbfbfa;
   --text: #1d1d1f;
@@ -52,9 +62,12 @@ header {
   margin-bottom: 3rem;
 }
 
+/* The logo: "Closed Form □" in STIX Two Text. 18px keeps the capitals
+   the same height as the 17px system font around it. */
 .brand {
+  font-family: "STIX Two Text", Georgia, "Times New Roman", serif;
+  font-size: 1.125rem;
   font-weight: 600;
-  letter-spacing: -0.01em;
   color: var(--text);
   text-decoration: none;
 }
@@ -70,8 +83,11 @@ header {
   border: 0.12em solid currentColor;
 }
 
+/* STIX Two's capitals are 0.657em tall, so the square matches them. */
 .brand::after {
   content: "";
+  width: 0.66em;
+  height: 0.66em;
   margin-left: 0.35em;
 }
 
