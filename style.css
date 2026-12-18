@@ -59,6 +59,16 @@ header {
   text-decoration: none;
 }
 
+/* The mark: a square at cap height after the name, like the end of a proof. */
+.brand::after {
+  content: "";
+  display: inline-block;
+  width: 0.7em;
+  height: 0.7em;
+  margin-left: 0.35em;
+  background: currentColor;
+}
+
 nav a { margin-left: 1.25rem; color: var(--muted); text-decoration: none; }
 nav a:first-child { margin-left: 0; }
 nav a:hover, nav a[aria-current="page"] { color: var(--text); }
