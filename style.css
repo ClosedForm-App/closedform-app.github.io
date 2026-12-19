@@ -125,3 +125,28 @@ footer {
   color: var(--muted);
 }
 footer a { color: var(--muted); }
+
+/* Language switcher at the bottom of the footer. */
+.languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  margin-top: 0.75rem;
+}
+.languages a { margin-left: 0; }
+
+/* Chinese, Japanese, Korean: roomier lines, normal tracking on the big
+   heading, no slanted emphasis (CJK fonts have no italics), and each
+   language's own line-breaking rules. */
+body:lang(zh), body:lang(ja), body:lang(ko) { line-height: 1.75; }
+h1:lang(zh), h1:lang(ja), h1:lang(ko) { letter-spacing: 0; }
+em:lang(zh), em:lang(ja), em:lang(ko) { font-style: normal; font-weight: 600; }
+:lang(ja) { line-break: strict; }
+:lang(ko) { word-break: keep-all; }
+
+/* German: long compound words ("Datenschutzerklärung") in headings. */
+h1:lang(de), h2:lang(de) {
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
