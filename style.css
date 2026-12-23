@@ -150,3 +150,44 @@ h1:lang(de), h2:lang(de) {
   hyphens: auto;
   overflow-wrap: break-word;
 }
+
+/* App pages, and the link to each one on the home page. */
+.app {
+  display: flex;
+  align-items: center;
+  margin: 2rem 0;
+  padding: 0.75rem 1rem 0.75rem 0.75rem;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  color: var(--muted);
+  text-decoration: none;
+}
+.app:hover { border-color: var(--muted); }
+.app img { flex: none; margin-right: 0.75rem; }
+.app strong { color: var(--text); }
+
+.app-title { display: flex; align-items: center; margin: 0 0 1rem -0.5rem; }
+.app-title img { flex: none; margin-right: 0.75rem; }
+.app-title h1 { margin: 0; }
+
+.button {
+  display: inline-block;
+  padding: 0.5rem 1.1rem;
+  border-radius: 8px;
+  background: var(--text);
+  color: var(--bg);
+  text-decoration: none;
+}
+.button:hover { opacity: 0.85; }
+
+/* Two window captures side by side, stacked on a phone. Their shadows are
+   part of the images. */
+.shots { display: flex; align-items: center; margin: 1.5rem -0.75rem; }
+.shots picture { flex: 1 1 0; min-width: 0; }
+.shots img { display: block; width: 100%; height: auto; }
+
+@media (max-width: 34rem) {
+  .shots { display: block; }
+}
+
+sub, sup { line-height: 0; }
