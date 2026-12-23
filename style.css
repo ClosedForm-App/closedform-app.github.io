@@ -153,18 +153,25 @@ h1:lang(de), h2:lang(de) {
 
 /* App pages, and the link to each one on the home page. */
 .app {
-  display: flex;
-  align-items: center;
+  display: block;
   margin: 2rem 0;
-  padding: 0.75rem 1rem 0.75rem 0.75rem;
+  padding: 0.75rem;
   border: 1px solid var(--rule);
   border-radius: 12px;
   color: var(--muted);
   text-decoration: none;
 }
 .app:hover { border-color: var(--muted); }
-.app img { flex: none; margin-right: 0.75rem; }
 .app strong { color: var(--text); }
+.app-name { display: flex; align-items: center; }
+.app-name img { flex: none; margin-right: 0.75rem; }
+
+/* Small captures in one row of equal height: each grows by its aspect ratio. */
+.thumbs { display: flex; margin-top: 0.75rem; }
+.thumbs picture { flex: 0.833 1 0; min-width: 0; }
+.thumbs picture:nth-child(3) { flex-grow: 0.714; }
+.thumbs picture:nth-child(even) { flex-grow: 1.082; }
+.thumbs img { display: block; width: 100%; height: auto; }
 
 .app-title { display: flex; align-items: center; margin: 0 0 1rem -0.5rem; }
 .app-title img { flex: none; margin-right: 0.75rem; }
@@ -182,12 +189,14 @@ h1:lang(de), h2:lang(de) {
 
 /* Two window captures side by side, stacked on a phone. Their shadows are
    part of the images. */
-.shots { display: flex; align-items: center; margin: 1.5rem -0.75rem; }
+.shots { display: flex; align-items: center; max-width: 30rem; margin: 1.5rem auto; }
 .shots picture { flex: 1 1 0; min-width: 0; }
 .shots img { display: block; width: 100%; height: auto; }
 
 @media (max-width: 34rem) {
-  .shots { display: block; }
+  .shots { display: block; max-width: 17rem; }
+  .thumbs { flex-wrap: wrap; align-items: center; }
+  .thumbs picture, .thumbs picture:nth-child(n) { flex: 0 0 50%; }
 }
 
 sub, sup { line-height: 0; }

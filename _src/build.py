@@ -19,6 +19,7 @@ GitHub Pages runs Jekyll, which skips folders starting with "_", so _src/
 is never published. Uses only the standard library.
 """
 
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -71,6 +72,8 @@ def build():
     strings = {code: json.loads((SRC / code / "strings.json").read_text(encoding="utf-8"))
                for code, _ in LANGUAGES}
     default_folder = LANGUAGES[0][1]
+    # Changes with the stylesheet, so browsers never pair a new page with an old one.
+    css = hashlib.sha256((ROOT / "style.css").read_bytes()).hexdigest()[:8]
     written = 0
 
     for code, folder in LANGUAGES:
@@ -102,7 +105,7 @@ def build():
                              f'{links}      </nav>\n')
 
             values = {
-                "comment": comment, "lang": code,
+                "comment": comment, "lang": code, "css": css,
                 "title": meta["title"], "description": meta["description"],
                 "alternates": alternates, "home": url(folder, "home"), "nav": nav,
                 "main": main, "footer": footer, "languages": languages,
