@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nomogram · Closed Form</title>
+  <meta name="description" content="Nomogramは、Mac用のフローチャートプログラミングアプリです。プログラムを描き、1ステップずつ実行し、Swiftのソースコードとして書き出せます。買い切りで、オフラインで動作します。">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/style.css?v=46a1ef07">
+  <link rel="alternate" hreflang="en" href="https://closedform.app/nomogram/">
+  <link rel="alternate" hreflang="de" href="https://closedform.app/de/nomogram/">
+  <link rel="alternate" hreflang="es" href="https://closedform.app/es/nomogram/">
+  <link rel="alternate" hreflang="fr" href="https://closedform.app/fr/nomogram/">
+  <link rel="alternate" hreflang="ja" href="https://closedform.app/ja/nomogram/">
+  <link rel="alternate" hreflang="ko" href="https://closedform.app/ko/nomogram/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://closedform.app/zh-hans/nomogram/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://closedform.app/zh-hant/nomogram/">
+  <link rel="alternate" hreflang="x-default" href="https://closedform.app/nomogram/">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/ja/">Closed Form</a>
+      <nav>
+        <a href="/ja/about/">私たちについて</a>
+        <a href="/ja/support/">サポート</a>
+        <a href="/ja/privacy/">プライバシー</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="app-title">
+        <img src="/images/nomogram/icon.png" width="96" height="96" alt="">
+        <h1>Nomogram</h1>
+      </div>
+      <p class="lede">Mac用のフローチャートプログラミング。プログラムを描き、1ステップずつ実行し、Swiftのソースコードとして書き出せます。</p>
+      <p><a class="button" href="https://apps.apple.com/app/nomogram-flowchart-studio/id6829659014?mt=12">Mac App Storeで見る</a></p>
+      <p class="muted">macOS 11以降が必要です。買い切りで、サブスクリプションはありません。現在、EUでは販売していません。</p>
+
+      <picture class="shot">
+        <source srcset="/images/nomogram/main.webp" type="image/webp">
+        <img src="/images/nomogram/main.png" width="640" height="470" alt="メインウインドウ：フィボナッチ数を出力するフローチャートと、その下に実行結果">
+      </picture>
+
+      <p>図形を組み合わせてプログラムを作り、実行して動きを確かめましょう。図形は自動で正しい位置に収まります。Flowgorithm、RAPTOR、PSeIntを使ったことがあれば、すぐになじめます。</p>
+
+      <h2>描く</h2>
+      <ul>
+        <li>ifとelse、whileループとrepeat-whileループ、回数を数えるループ、リストの要素をたどるループ、自作の関数</li>
+        <li>間違いは、作っている途中でフローチャート上に説明付きで表示</li>
+      </ul>
+
+      <picture class="shot">
+        <source srcset="/images/nomogram/issue.webp" type="image/webp">
+        <img src="/images/nomogram/issue.png" width="640" height="470" loading="lazy" alt="フローチャート上に示されたエラー：存在しない関数の呼び出し">
+      </picture>
+
+      <h2>実行とデバッグ</h2>
+      <ul>
+        <li>ブレークポイントの設定、ステップオーバー、ステップイン、ステップアウト</li>
+        <li>実行中の変数の変化を表示。速度は、最高速から目で追える速さまで</li>
+        <li>コンソールでの入力と出力</li>
+        <li>タートルグラフィックス：プログラムでペンを動かしてキャンバスに絵を描き、画像として保存</li>
+      </ul>
+
+      <picture class="shot">
+        <source srcset="/images/nomogram/canvas.webp" type="image/webp">
+        <img src="/images/nomogram/canvas.png" width="640" height="470" loading="lazy" alt="正方形を描いている途中で一時停止したプログラム">
+      </picture>
+
+      <h2>読み込みと書き出し</h2>
+      <ul>
+        <li>フローチャートをSwiftのソースコードまたはPlaygroundとして書き出し</li>
+        <li>Swiftのコードをフローチャートとして読み込み</li>
+        <li>Flowgorithmのファイル（.fprg）の読み込みと書き出し。WindowsとMacが混在するクラスでもプログラムを共有できます</li>
+      </ul>
+
+      <h2>そのほか</h2>
+      <ul>
+        <li>すべての操作がキーボードだけでも、VoiceOverでも可能</li>
+        <li>フローチャートのプリント</li>
+        <li>プログラムは1つのファイルにまとまるので、メールでの送信や課題の提出が簡単</li>
+        <li>日本語、英語、ドイツ語、スペイン語、フランス語、イタリア語、ポルトガル語（ブラジル）、簡体字中国語、繁体字中国語に対応</li>
+      </ul>
+
+      <h2>まだできないこと</h2>
+      <p>Nomogramはまだバージョン1.0です。課題の途中で気づくより、ここで知っておいてください。</p>
+      <ul>
+        <li><strong>Swiftのすべて。</strong>扱える値は、整数、小数、文字列、真偽値と、それらのリストです。クラス、クロージャ、オプショナルなど、それを超えるコードを読み込むと、その部分はコードのブロックとして残りますが、Nomogramでは実行できません。</li>
+        <li><strong>すべてのフローチャートのFlowgorithmへの書き出し。</strong>Flowgorithmにない機能を使っていると、.fprgとして書き出せません。原因になっている図形はNomogramが示します。</li>
+        <li><strong>ほかの言語。</strong>書き出せるのはSwiftとFlowgorithmのファイルで、PythonやJavaには対応していません。</li>
+        <li><strong>ファイルとインターネット。</strong>プログラムから使えるのは、コンソールとキャンバスだけです。</li>
+        <li><strong>フローチャートの画像化。</strong>プリントはできますが、画像としては書き出せません。</li>
+        <li><strong>iPhoneとiPad。</strong>今のところMac版だけです。</li>
+      </ul>
+      <p>必要な機能が見つからないときは、<a href="mailto:support@closedform.app">お知らせください</a>。次に何をつくるかを決める参考にします。</p>
+
+      <h2>「Nomogram」の由来</h2>
+      <p>ノモグラム（計算図表）は、計算に使う図です。目盛りの上に定規を当てると、答えが読み取れます。このNomogramは、プログラムを実行します。</p>
+
+      <h2>プライバシー</h2>
+      <p>Nomogramはネットワークにアクセスしません。作業内容はMacの中だけに残り、データは一切収集しません。詳しくは<a href="/ja/privacy/">プライバシーポリシー</a>をご覧ください。</p>
+
+      <h2>ヘルプ</h2>
+      <p>ご質問、不具合の報告、ご要望は<a href="/ja/support/">サポート</a>へどうぞ。</p>
+    </main>
+
+    <footer>
+      © Closed Form LLC · <a href="/ja/about/">私たちについて</a> · <a href="/ja/privacy/">プライバシー</a> · <a href="/ja/support/">サポート</a>
+      <nav class="languages" aria-label="言語">
+        <a href="/nomogram/" lang="en" hreflang="en">English</a>
+        <a href="/de/nomogram/" lang="de" hreflang="de">Deutsch</a>
+        <a href="/es/nomogram/" lang="es" hreflang="es">Español</a>
+        <a href="/fr/nomogram/" lang="fr" hreflang="fr">Français</a>
+        <a href="/ja/nomogram/" lang="ja" hreflang="ja" aria-current="page">日本語</a>
+        <a href="/ko/nomogram/" lang="ko" hreflang="ko">한국어</a>
+        <a href="/zh-hans/nomogram/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+        <a href="/zh-hant/nomogram/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>

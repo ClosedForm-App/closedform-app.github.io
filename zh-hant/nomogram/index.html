@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nomogram · Closed Form</title>
+  <meta name="description" content="Nomogram 是一款 Mac 上的流程圖程式設計 App：畫出程式，逐步執行，並輸出為 Swift 原始碼。一次付費，離線可用。">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/style.css?v=46a1ef07">
+  <link rel="alternate" hreflang="en" href="https://closedform.app/nomogram/">
+  <link rel="alternate" hreflang="de" href="https://closedform.app/de/nomogram/">
+  <link rel="alternate" hreflang="es" href="https://closedform.app/es/nomogram/">
+  <link rel="alternate" hreflang="fr" href="https://closedform.app/fr/nomogram/">
+  <link rel="alternate" hreflang="ja" href="https://closedform.app/ja/nomogram/">
+  <link rel="alternate" hreflang="ko" href="https://closedform.app/ko/nomogram/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://closedform.app/zh-hans/nomogram/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://closedform.app/zh-hant/nomogram/">
+  <link rel="alternate" hreflang="x-default" href="https://closedform.app/nomogram/">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/zh-hant/">Closed Form</a>
+      <nav>
+        <a href="/zh-hant/about/">關於</a>
+        <a href="/zh-hant/support/">支援</a>
+        <a href="/zh-hant/privacy/">隱私權</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="app-title">
+        <img src="/images/nomogram/icon.png" width="96" height="96" alt="">
+        <h1>Nomogram</h1>
+      </div>
+      <p class="lede">Mac 上的流程圖程式設計。畫出程式，逐步執行，並輸出為 Swift 原始碼。</p>
+      <p><a class="button" href="https://apps.apple.com/app/nomogram-flowchart-studio/id6829659014?mt=12">在 Mac App Store 中檢視</a></p>
+      <p class="muted">需要 macOS 11 或以上版本。只需購買一次，無需訂閱。目前未在歐盟販售。</p>
+
+      <picture class="shot">
+        <source srcset="/images/nomogram/main.webp" type="image/webp">
+        <img src="/images/nomogram/main.png" width="640" height="470" alt="主視窗：輸出費波那契數的流程圖，下方是執行結果">
+      </picture>
+
+      <p>用會自動就位的圖形組出程式，然後按下執行，看它如何運作。如果你用過 Flowgorithm、RAPTOR 或 PSeInt，很快就能上手。</p>
+
+      <h2>繪製</h2>
+      <ul>
+        <li>if 和 else、while 和 repeat-while 迴圈、計數迴圈、逐一處理列表的迴圈，以及你自己的函式</li>
+        <li>組合時就在流程圖上標出錯誤，並說明原因</li>
+      </ul>
+
+      <picture class="shot">
+        <source srcset="/images/nomogram/issue.webp" type="image/webp">
+        <img src="/images/nomogram/issue.png" width="640" height="470" loading="lazy" alt="流程圖上標出的錯誤：呼叫了不存在的函式">
+      </picture>
+
+      <h2>執行與除錯</h2>
+      <ul>
+        <li>設定中斷點，逐步執行、進入函式或跳出函式</li>
+        <li>觀察變數在執行中的變化，可以全速執行，也可以慢到看得清每一步</li>
+        <li>在主控台中輸入資料和查看結果</li>
+        <li>海龜繪圖：用程式移動畫筆，在畫布上作畫，並可將圖畫儲存為影像</li>
+      </ul>
+
+      <picture class="shot">
+        <source srcset="/images/nomogram/canvas.webp" type="image/webp">
+        <img src="/images/nomogram/canvas.png" width="640" height="470" loading="lazy" alt="畫正方形畫到一半時暫停的程式">
+      </picture>
+
+      <h2>輸入與輸出</h2>
+      <ul>
+        <li>將流程圖輸出為 Swift 原始碼或 Playground</li>
+        <li>將 Swift 程式碼輸入為流程圖</li>
+        <li>打開和輸出 Flowgorithm 檔案（.fprg），同時使用 Windows 和 Mac 的班級也能共享程式</li>
+      </ul>
+
+      <h2>還有</h2>
+      <ul>
+        <li>所有操作都可以只用鍵盤或透過旁白（VoiceOver）完成</li>
+        <li>列印流程圖</li>
+        <li>每個程式就是一個檔案，方便用電子郵件傳送或繳交作業</li>
+        <li>支援繁體中文、簡體中文、英文、德文、西班牙文、法文、義大利文、葡萄牙文（巴西）和日文</li>
+      </ul>
+
+      <h2>目前還做不到的</h2>
+      <p>Nomogram 目前是 1.0 版。與其作業寫到一半才發現，不如先在這裡說清楚：</p>
+      <ul>
+        <li><strong>完整的 Swift。</strong>可用的值有整數、小數、文字、真假值，以及由它們組成的列表。如果輸入的程式碼超出這個範圍，例如用到類別、閉包或可選型別，這些部分會保留為程式碼區塊，但 Nomogram 無法執行。</li>
+        <li><strong>把所有流程圖輸出到 Flowgorithm。</strong>如果流程圖用到了 Flowgorithm 沒有的功能，就不能輸出為 .fprg。Nomogram 會標出是哪些圖形的問題。</li>
+        <li><strong>其他語言。</strong>可以輸出 Swift 和 Flowgorithm 檔案，不能輸出 Python 或 Java。</li>
+        <li><strong>檔案和網路。</strong>你的程式只能使用主控台和畫布。</li>
+        <li><strong>將流程圖存為影像。</strong>流程圖可以列印，但還不能輸出為影像。</li>
+        <li><strong>iPhone 和 iPad。</strong>目前只有 Mac 版。</li>
+      </ul>
+      <p>缺少你需要的功能？<a href="mailto:support@closedform.app">告訴我們</a>，這會幫助我們決定接下來做什麼。</p>
+
+      <h2>為什麼叫 Nomogram？</h2>
+      <p>Nomogram 的意思是「列線圖」，一種用來計算的圖：把直尺放在刻度上，就能讀出答案。而這一個，可以執行程式。</p>
+
+      <h2>隱私</h2>
+      <p>Nomogram 不連接網路。你的內容只留在你的 Mac 上，App 不收集任何資料。詳見我們的<a href="/zh-hant/privacy/">隱私權政策</a>。</p>
+
+      <h2>協助</h2>
+      <p>有問題、發現錯誤或有建議？請前往<a href="/zh-hant/support/">支援</a>頁面。</p>
+    </main>
+
+    <footer>
+      © Closed Form LLC · <a href="/zh-hant/about/">關於</a> · <a href="/zh-hant/privacy/">隱私權</a> · <a href="/zh-hant/support/">支援</a>
+      <nav class="languages" aria-label="語言">
+        <a href="/nomogram/" lang="en" hreflang="en">English</a>
+        <a href="/de/nomogram/" lang="de" hreflang="de">Deutsch</a>
+        <a href="/es/nomogram/" lang="es" hreflang="es">Español</a>
+        <a href="/fr/nomogram/" lang="fr" hreflang="fr">Français</a>
+        <a href="/ja/nomogram/" lang="ja" hreflang="ja">日本語</a>
+        <a href="/ko/nomogram/" lang="ko" hreflang="ko">한국어</a>
+        <a href="/zh-hans/nomogram/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+        <a href="/zh-hant/nomogram/" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>

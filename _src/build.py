@@ -41,7 +41,7 @@ LANGUAGES = [
     ("zh-Hant", "zh-hant"),
 ]
 
-PAGES = ["home", "about", "support", "privacy", "figure-snac"]
+PAGES = ["home", "about", "support", "privacy", "figure-snac", "nomogram"]
 NAV = ["about", "support", "privacy"]
 FOOTER = ["about", "privacy", "support"]
 

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nomogram · Closed Form</title>
+  <meta name="description" content="Nomogram est une app pour programmer avec des organigrammes sur Mac&nbsp;: dessinez un programme, exécutez-le pas à pas et exportez-le en code source Swift. Un seul achat, fonctionne hors ligne.">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/style.css?v=46a1ef07">
+  <link rel="alternate" hreflang="en" href="https://closedform.app/nomogram/">
+  <link rel="alternate" hreflang="de" href="https://closedform.app/de/nomogram/">
+  <link rel="alternate" hreflang="es" href="https://closedform.app/es/nomogram/">
+  <link rel="alternate" hreflang="fr" href="https://closedform.app/fr/nomogram/">
+  <link rel="alternate" hreflang="ja" href="https://closedform.app/ja/nomogram/">
+  <link rel="alternate" hreflang="ko" href="https://closedform.app/ko/nomogram/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://closedform.app/zh-hans/nomogram/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://closedform.app/zh-hant/nomogram/">
+  <link rel="alternate" hreflang="x-default" href="https://closedform.app/nomogram/">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/fr/">Closed Form</a>
+      <nav>
+        <a href="/fr/about/">À propos</a>
+        <a href="/fr/support/">Assistance</a>
+        <a href="/fr/privacy/">Confidentialité</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="app-title">
+        <img src="/images/nomogram/icon.png" width="96" height="96" alt="">
+        <h1>Nomogram</h1>
+      </div>
+      <p class="lede">Programmer avec des organigrammes, sur Mac. Dessinez un programme, exécutez-le pas à pas et exportez-le en code source Swift.</p>
+      <p><a class="button" href="https://apps.apple.com/app/nomogram-flowchart-studio/id6829659014?mt=12">Voir sur le Mac App Store</a></p>
+      <p class="muted">Nécessite macOS 11 ou version ultérieure. Un seul achat, sans abonnement. Actuellement non vendue dans l’UE.</p>
+
+      <picture class="shot">
+        <source srcset="/images/nomogram/main.webp" type="image/webp">
+        <img src="/images/nomogram/main.png" width="640" height="470" alt="La fenêtre principale&nbsp;: un organigramme qui affiche des nombres de Fibonacci, avec le résultat en dessous">
+      </picture>
+
+      <p>Construisez un programme avec des formes qui s’emboîtent toutes seules, lancez-le et regardez-le fonctionner. Si vous avez utilisé Flowgorithm, RAPTOR ou PSeInt, vous serez en terrain connu.</p>
+
+      <h2>Dessiner</h2>
+      <ul>
+        <li>If et else, boucles while et repeat-while, boucles avec compteur, boucles sur une liste et vos propres fonctions</li>
+        <li>Les erreurs sont signalées sur l’organigramme pendant que vous le construisez, avec une explication</li>
+      </ul>
+
+      <picture class="shot">
+        <source srcset="/images/nomogram/issue.webp" type="image/webp">
+        <img src="/images/nomogram/issue.png" width="640" height="470" loading="lazy" alt="Une erreur signalée sur l’organigramme&nbsp;: l’appel d’une fonction qui n’existe pas">
+      </picture>
+
+      <h2>Exécuter et déboguer</h2>
+      <ul>
+        <li>Placez des points d’arrêt et avancez pas à pas, en entrant dans les fonctions, en les passant ou en en sortant</li>
+        <li>Regardez les variables changer pendant l’exécution, à pleine vitesse ou assez lentement pour suivre</li>
+        <li>Saisissez les entrées et lisez les sorties dans la console</li>
+        <li>Dessinez avec la tortue&nbsp;: votre programme déplace un crayon sur un canevas, et vous pouvez enregistrer le dessin</li>
+      </ul>
+
+      <picture class="shot">
+        <source srcset="/images/nomogram/canvas.webp" type="image/webp">
+        <img src="/images/nomogram/canvas.png" width="640" height="470" loading="lazy" alt="Un programme en pause pendant qu’il dessine un carré">
+      </picture>
+
+      <h2>Importer et exporter</h2>
+      <ul>
+        <li>Exportez un organigramme en code source Swift ou en playground</li>
+        <li>Importez du code Swift sous forme d’organigramme</li>
+        <li>Ouvrez des fichiers Flowgorithm (.fprg) et exportez-en aussi, pour qu’une classe équipée de Windows et de Mac puisse partager ses programmes</li>
+      </ul>
+
+      <h2>Et aussi</h2>
+      <ul>
+        <li>S’utilise entièrement au clavier ou avec VoiceOver</li>
+        <li>Imprimez vos organigrammes</li>
+        <li>Chaque programme est un seul fichier, facile à envoyer par e-mail ou à rendre</li>
+        <li>En français, anglais, allemand, espagnol, italien, portugais du Brésil, japonais, chinois simplifié et chinois traditionnel</li>
+      </ul>
+
+      <h2>Ce qu’elle ne fait pas encore</h2>
+      <p>Nomogram en est à la version 1.0. Mieux vaut l’apprendre ici qu’au milieu d’un devoir&nbsp;:</p>
+      <ul>
+        <li><strong>Tout Swift.</strong> Les valeurs sont des entiers, des nombres décimaux, du texte, vrai ou faux, et des listes de ces valeurs. Si vous importez du code qui va plus loin, avec des classes, des closures ou des optionnels par exemple, ces parties sont conservées sous forme de blocs de code que Nomogram ne peut pas exécuter.</li>
+        <li><strong>Tous les organigrammes dans Flowgorithm.</strong> Si le vôtre utilise quelque chose que Flowgorithm n’a pas, il ne peut pas être exporté en .fprg. Nomogram vous montre quelles formes posent problème.</li>
+        <li><strong>Les autres langages.</strong> Elle exporte des fichiers Swift et Flowgorithm, pas Python ni Java.</li>
+        <li><strong>Les fichiers et Internet.</strong> Vos programmes peuvent utiliser la console et le canevas, rien d’autre.</li>
+        <li><strong>Les organigrammes en image.</strong> Vous pouvez imprimer un organigramme, mais pas l’exporter en image.</li>
+        <li><strong>L’iPhone et l’iPad.</strong> Elle n’existe que sur Mac pour l’instant.</li>
+      </ul>
+      <p>Il vous manque quelque chose&nbsp;? <a href="mailto:support@closedform.app">Dites-le-nous</a>. Cela nous aide à choisir la suite.</p>
+
+      <h2>Pourquoi «&nbsp;Nomogram&nbsp;»&nbsp;?</h2>
+      <p>Un nomogramme est un diagramme avec lequel on calcule&nbsp;: on pose une règle sur ses échelles et on lit le résultat. Celui-ci exécute des programmes.</p>
+
+      <h2>Confidentialité</h2>
+      <p>Nomogram n’a aucun accès au réseau. Votre travail reste sur votre Mac, et l’app ne collecte aucune donnée. Consultez notre <a href="/fr/privacy/">politique de confidentialité</a>.</p>
+
+      <h2>Aide</h2>
+      <p>Une question, un bug, une idée&nbsp;? Consultez la page <a href="/fr/support/">Assistance</a>.</p>
+    </main>
+
+    <footer>
+      © Closed Form LLC · <a href="/fr/about/">À propos</a> · <a href="/fr/privacy/">Confidentialité</a> · <a href="/fr/support/">Assistance</a>
+      <nav class="languages" aria-label="Langue">
+        <a href="/nomogram/" lang="en" hreflang="en">English</a>
+        <a href="/de/nomogram/" lang="de" hreflang="de">Deutsch</a>
+        <a href="/es/nomogram/" lang="es" hreflang="es">Español</a>
+        <a href="/fr/nomogram/" lang="fr" hreflang="fr" aria-current="page">Français</a>
+        <a href="/ja/nomogram/" lang="ja" hreflang="ja">日本語</a>
+        <a href="/ko/nomogram/" lang="ko" hreflang="ko">한국어</a>
+        <a href="/zh-hans/nomogram/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+        <a href="/zh-hant/nomogram/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>
