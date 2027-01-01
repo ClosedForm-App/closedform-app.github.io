@@ -6,7 +6,8 @@
 English is written at the site root (/, /about/, ...) and every other
 language under its own folder (/ja/, /ja/about/, ...). Each page gets its
 <html lang>, hreflang links to every translation, and a language switcher
-in the footer.
+in the footer. Also writes sitemap.xml (every page) and robots.txt, and puts
+the site's name on the English home page as structured data for Google.
 
 Sources, one folder per language:
   _src/layout.html          the skeleton shared by every page
@@ -44,6 +45,15 @@ LANGUAGES = [
 PAGES = ["home", "about", "support", "privacy", "figure-snac", "nomogram"]
 NAV = ["about", "support", "privacy"]
 FOOTER = ["about", "privacy", "support"]
+
+# Tells Google what to call the site in results. Only the root home page counts.
+SITE_NAME = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Closed Form",
+    "alternateName": ["Closed Form LLC", "closedform.app"],
+    "url": f"{SITE}/",
+}
 
 
 def url(folder, page):
@@ -104,10 +114,15 @@ def build():
                 languages = (f'      <nav class="languages" aria-label="{s["language"]}">\n'
                              f'{links}      </nav>\n')
 
+            structured = ""
+            if page == "home" and folder == default_folder:
+                structured = (f'  <script type="application/ld+json">\n'
+                              f'{json.dumps(SITE_NAME, indent=2)}\n  </script>\n')
+
             values = {
                 "comment": comment, "lang": code, "css": css,
                 "title": meta["title"], "description": meta["description"],
-                "alternates": alternates, "home": url(folder, "home"), "nav": nav,
+                "alternates": alternates, "structured": structured, "home": url(folder, "home"), "nav": nav,
                 "main": main, "footer": footer, "languages": languages,
             }
             html = re.sub(r"\{\{(\w+)\}\}", lambda m: values[m.group(1)], layout)
@@ -116,6 +131,15 @@ def build():
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_bytes(html.encode("utf-8"))
             written += 1
+
+    locations = "".join(f"  <url><loc>{SITE}{url(folder, page)}</loc></url>\n"
+                        for _, folder in LANGUAGES for page in PAGES)
+    (ROOT / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f"{locations}</urlset>\n", encoding="utf-8")
+    (ROOT / "robots.txt").write_text(
+        f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
 
     print(f"Wrote {written} pages in {len(LANGUAGES)} languages.")
 
